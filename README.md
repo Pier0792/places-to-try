@@ -8,6 +8,10 @@
 
 This is a product case study. It covers the problem, the decisions behind the app and what comes next. The app is live, and its source code is private.
 
+## Why I built it
+
+I built Places To Try because I was tired of having hundreds of restaurants and places to try scattered across Instagram, TikTok and random notes. I wanted one place that turned all those saves into a map I'd actually use.
+
 ## The problem
 
 Restaurant tips arrive everywhere: an Instagram Reel, a TikTok, a friend's Google Maps list, a screenshot, a note on your phone. Each one is saved in a different place, so when you are hungry in a particular neighbourhood, none of them help.
